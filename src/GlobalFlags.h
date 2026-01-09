@@ -1,0 +1,5 @@
+#pragma once
+
+extern bool g_isPlayerInputLocked;
+const int SCREEN_WIDTH = 1600;
+const int SCREEN_HEIGHT = 1000;

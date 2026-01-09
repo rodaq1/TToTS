@@ -1,0 +1,3 @@
+/home/rodaqqq/Documents/streetfighter/build/CMakeFiles/TToTS.dir
+/home/rodaqqq/Documents/streetfighter/build/CMakeFiles/edit_cache.dir
+/home/rodaqqq/Documents/streetfighter/build/CMakeFiles/rebuild_cache.dir
